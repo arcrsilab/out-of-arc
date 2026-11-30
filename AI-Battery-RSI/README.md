@@ -6,10 +6,8 @@
 
 - `AI-Battery-RSI-Chinese-Review.docx`：包含全部正文、表格和53幅图的Word版本。
 - `AI-Battery-RSI-Chinese-Review.html`：支持章节导航、图表浏览和引用跳转的HTML版本。
+- `AI-Battery-RSI-Chinese-Review.md`：统一Markdown内容源，可直接在GitHub中阅读。
 - `assets/figures/`：HTML所用的本地图表资源。
-- 压缩包中的 `chinese-review.md`：统一Markdown内容源。
-- 压缩包中的 `chinese-review-style.md`：由作者提供的两篇中文综述归纳形成的项目写作模板。
-- 压缩包中的 `review-manuscript-validation.json`：章节字数、引用和图表统计。
 
 ## 内容范围
 
@@ -24,4 +22,5 @@
 - 53幅图表资源。
 - 未知引用和图表断链均为0。
 
-当前版本已完成Markdown、HTML和DOCX构建及OOXML结构检查。由于执行环境未提供可用的Word或LibreOffice渲染器，本版本尚未完成DOCX逐页视觉验收，也未将旧版PDF作为本次重构版PDF发布。
+当前版本已完成Markdown、HTML和DOCX构建及OOXML结构检查。GitHub中的DOCX由经过SHA-256校验的原始文件重建，文件哈希为 `1889C1CF1D44C6E38BF3531F1D855FE9CA233DC98D533874FC53FC113AA2095A`。由于执行环境未提供可用的Word或LibreOffice渲染器，本版本尚未完成DOCX逐页视觉验收，也未将旧版PDF作为本次重构版PDF发布。
+
