@@ -1,0 +1,2 @@
+Trigger DOCX reconstruction after workflow installation.
+Source commit: b9bc5622b18377601928d15d64f9eb4fba7d69a6
