@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .bg{fill:#f7f9fc}.title{font:700 42px 'Microsoft YaHei';fill:#14253d}.sub{font:22px 'Microsoft YaHei';fill:#53657d}.h{font:700 24px 'Microsoft YaHei';fill:#10233b}.t{font:19px 'Microsoft YaHei';fill:#334960}.box{stroke-width:3}.arrow{stroke:#5e7188;stroke-width:4;fill:none;marker-end:url(#m)}.warn{stroke:#b65353;stroke-width:3;stroke-dasharray:10 8;fill:none}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#5e7188"/></marker>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <text class="title" x="90" y="75">世界模型、任务预测模型与数字孪生的能力边界</text>
+  <text class="sub" x="90" y="115">预测可用于规划，但不自动等于经过校准的物理真值</text>
+  <rect class="box" x="90" y="230" width="300" height="210" rx="22" fill="#eaf2ff" stroke="#3d72bd"/>
+  <text class="h" x="130" y="285">历史观测与动作</text><text class="t" x="130" y="335">图像、状态、控制量</text><text class="t" x="130" y="375">设备日志、过程传感</text>
+  <rect class="box" x="500" y="230" width="300" height="210" rx="22" fill="#f3edfc" stroke="#7654ac"/>
+  <text class="h" x="540" y="285">学习型世界模型</text><text class="t" x="540" y="335">潜在状态转移</text><text class="t" x="540" y="375">奖励/结果预测</text>
+  <rect class="box" x="910" y="230" width="260" height="210" rx="22" fill="#fff2dc" stroke="#c27a1d"/>
+  <text class="h" x="950" y="285">候选轨迹</text><text class="t" x="950" y="335">想象、排序</text><text class="t" x="950" y="375">风险筛选</text>
+  <rect class="box" x="1280" y="230" width="230" height="210" rx="22" fill="#e8f7f0" stroke="#27845f"/>
+  <text class="h" x="1320" y="285">闭环执行</text><text class="t" x="1320" y="335">真实反馈</text><text class="t" x="1320" y="375">在线修正</text>
+  <path class="arrow" d="M390 335 H480"/><path class="arrow" d="M800 335 H890"/><path class="arrow" d="M1170 335 H1260"/>
+  <rect class="box" x="260" y="580" width="1080" height="170" rx="24" fill="#fff" stroke="#607087"/>
+  <text class="h" x="310" y="630">工程有效性的附加条件</text>
+  <text class="t" x="310" y="680">物理边界条件　计量校准　不确定性覆盖　分布外检测　安全互锁　真实实验回标</text>
+  <path class="warn" d="M650 440 V560"/>
+  <text class="t" x="675" y="500" fill="#9a3f3f">缺少这些条件时，只能视为任务预测器，不能视为高保真数字孪生</text>
+</svg>

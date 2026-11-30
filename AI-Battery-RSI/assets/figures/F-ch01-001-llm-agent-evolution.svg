@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">2017—2025大语言模型到工具增强推理的能力演进</title>
+  <desc id="desc">按架构、训练、推理时方法和外部系统四条轨道组织代表工作，强调演进不是单一规模轴。</desc>
+  <style>
+    .bg{fill:#f8fafc}.title{font:700 30px 'Microsoft YaHei',sans-serif;fill:#0f172a}.sub{font:16px 'Microsoft YaHei',sans-serif;fill:#475569}.axis{stroke:#94a3b8;stroke-width:2}.year{font:700 17px 'Microsoft YaHei',sans-serif;fill:#334155}.lane{font:700 18px 'Microsoft YaHei',sans-serif;fill:#0f172a}.box{stroke-width:1.5;rx:10}.b1{fill:#dbeafe;stroke:#2563eb}.b2{fill:#dcfce7;stroke:#16a34a}.b3{fill:#fef3c7;stroke:#d97706}.b4{fill:#f3e8ff;stroke:#9333ea}.h{font:700 16px 'Microsoft YaHei',sans-serif;fill:#0f172a}.t{font:14px 'Microsoft YaHei',sans-serif;fill:#334155}.note{font:15px 'Microsoft YaHei',sans-serif;fill:#7c2d12}.dash{stroke:#cbd5e1;stroke-width:1;stroke-dasharray:5 5}
+  </style>
+  <rect class="bg" width="1400" height="760"/>
+  <text class="title" x="52" y="58">从模型演进到 Agent：四条能力轴，而非一条“参数规模”轴</text>
+  <text class="sub" x="52" y="88">代表工作只说明相应机制与实验范围；不构成统一智能排名</text>
+  <line class="axis" x1="210" y1="132" x2="1340" y2="132"/>
+  <g>
+    <text class="year" x="218" y="122">2017</text><text class="year" x="402" y="122">2020</text><text class="year" x="602" y="122">2022</text><text class="year" x="815" y="122">2023</text><text class="year" x="1030" y="122">2024</text><text class="year" x="1230" y="122">2025</text>
+    <line class="dash" x1="240" y1="142" x2="240" y2="650"/><line class="dash" x1="430" y1="142" x2="430" y2="650"/><line class="dash" x1="630" y1="142" x2="630" y2="650"/><line class="dash" x1="845" y1="142" x2="845" y2="650"/><line class="dash" x1="1060" y1="142" x2="1060" y2="650"/><line class="dash" x1="1260" y1="142" x2="1260" y2="650"/>
+  </g>
+  <text class="lane" x="52" y="205">架构</text><text class="lane" x="52" y="325">训练与对齐</text><text class="lane" x="52" y="445">推理时方法</text><text class="lane" x="52" y="565">外部系统</text>
+  <rect class="box b1" x="210" y="166" width="230" height="78"/><text class="h" x="226" y="194">Transformer</text><text class="t" x="226" y="219">注意力序列建模与并行训练</text>
+  <rect class="box b1" x="408" y="406" width="235" height="78"/><text class="h" x="424" y="434">GPT-3 上下文学习</text><text class="t" x="424" y="459">文本示例适配，不更新任务权重</text>
+  <rect class="box b2" x="590" y="278" width="230" height="78"/><text class="h" x="606" y="306">Chinchilla</text><text class="t" x="606" y="331">参数与训练数据共同配置</text>
+  <rect class="box b2" x="720" y="278" width="240" height="78"/><text class="h" x="736" y="306">InstructGPT / RLHF</text><text class="t" x="736" y="331">示范、偏好与行为对齐</text>
+  <rect class="box b3" x="590" y="406" width="230" height="78"/><text class="h" x="606" y="434">CoT / Self-Consistency</text><text class="t" x="606" y="459">多步生成与多路径聚合</text>
+  <rect class="box b3" x="1028" y="406" width="245" height="78"/><text class="h" x="1044" y="434">测试时计算扩展</text><text class="t" x="1044" y="459">按难度分配搜索与验证预算</text>
+  <rect class="box b4" x="812" y="526" width="245" height="78"/><text class="h" x="828" y="554">ReAct / Toolformer</text><text class="t" x="828" y="579">行动反馈与学习式 API 调用</text>
+  <rect class="box b2" x="1195" y="278" width="150" height="78"/><text class="h" x="1211" y="306">DeepSeek-R1</text><text class="t" x="1211" y="331">可验证奖励</text>
+  <text class="note" x="52" y="704">边界：权重优化、上下文适配、推理时搜索与工具执行改变的是不同对象；任何一项都不能单独推出通用 Agent 或 RSI。</text>
+</svg>
