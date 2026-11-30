@@ -20,7 +20,7 @@ jobs:
         run: bash AI-Battery-RSI/reconstruct-docx.sh
       - name: Commit DOCX
         run: |
-          if git diff --quiet -- AI-Battery-RSI/AI-Battery-RSI-Chinese-Review.docx; then
+          if [[ -z "$(git status --porcelain -- AI-Battery-RSI/AI-Battery-RSI-Chinese-Review.docx)" ]]; then
             echo "DOCX is already up to date."
             exit 0
           fi
@@ -29,3 +29,4 @@ jobs:
           git add AI-Battery-RSI/AI-Battery-RSI-Chinese-Review.docx
           git commit -m "Add reconstructed AI Battery RSI review DOCX"
           git push
+
